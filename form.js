@@ -17,9 +17,9 @@
     var body = encodeURIComponent(summary());
     f.innerHTML =
       '<h2>Almost done</h2>' +
-      '<p class="sub">Our form is having trouble right now. Tap below to send your request by text, or call us.</p>' +
+      '<p class="sub">Our form is having trouble right now. Tap below to send your request by text.</p>' +
       '<a class="callbtn" style="display:block;text-align:center;margin:12px 0" href="sms:' + PHONE + '?&body=' + body + '">Text my request</a>' +
-      '<a class="callbtn" style="display:block;text-align:center;background:#0f2a44" href="tel:' + PHONE + '">Call (716) 777-0661</a>';
+      '<p class="fine">Texting is the fastest way to reach us.</p>';
   }
   f.addEventListener('submit', function (e) {
     e.preventDefault();
