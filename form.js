@@ -28,7 +28,7 @@
     var data = {};
     new FormData(f).forEach(function (v, k) { data[k] = v; });
     var done = false;
-    var timer = setTimeout(function () { if (!done) { done = true; fallback(); } }, 12000);
+    var timer = setTimeout(function () { if (!done) { done = true; fallback(); } }, 6000);
     fetch('https://formsubmit.co/ajax/nicholas@atlasgroupholdingsllc.com', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
